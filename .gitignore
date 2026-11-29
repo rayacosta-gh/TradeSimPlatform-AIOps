@@ -1,3 +1,4 @@
 .DS_Store
 /bin/
-.env.claude/settings.local.json
+.env
+.claude/settings.local.json
